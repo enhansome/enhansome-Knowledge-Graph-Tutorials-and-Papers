@@ -48,7 +48,7 @@
                 "open_issues": 40,
                 "owner": "sebastianruder",
                 "repo": "NLP-progress",
-                "stars": 22952,
+                "stars": 22950,
                 "topics": [
                   "dialogue",
                   "machine-learning",
@@ -76,7 +76,7 @@
                 "open_issues": 5,
                 "owner": "RManLuo",
                 "repo": "Awesome-LLM-KG",
-                "stars": 2619,
+                "stars": 2618,
                 "topics": [
                   "awsome",
                   "chatgpt",
@@ -107,7 +107,7 @@
                 "open_issues": 10,
                 "owner": "zjukg",
                 "repo": "KG-LLM-Papers",
-                "stars": 2242,
+                "stars": 2243,
                 "topics": [
                   "awesome",
                   "awesome-kg",
@@ -422,7 +422,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:51:23.287Z",
+    "last_updated": "2026-11-29T10:57:28.230Z",
     "original_repository_info": {
       "archived": false,
       "description": "Insightful Tutorials and Papers about Knowledge Graphs",
@@ -431,7 +431,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-11-16T06:16:19Z",
-      "open_issues": 6,
+      "open_issues": 7,
       "owner": "heathersherry",
       "repo": "Knowledge-Graph-Tutorials-and-Papers",
       "stars": 1081,
